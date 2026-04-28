@@ -45,9 +45,9 @@ const profile = {
   intro:
     "I build intelligent systems across machine learning, computer vision, multimodal reasoning, and agentic AI. I enjoy turning ambitious ideas into polished systems that feel fast, useful, and memorable.",
   links: {
-    email: "animan@example.com",
+    email: "animan.khandelwal@gmail.com",
     linkedin: "linkedin.com/in/animankhandelwal",
-    github: "github.com/animan",
+    github: "github.com/Animankhandelwal",
     portfolio: "animankhandelwal.dev",
   },
 };
